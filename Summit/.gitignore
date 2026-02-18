@@ -1,0 +1,51 @@
+# Xcode
+# ========================
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserstate
+
+# Personal / User Data
+# ========================
+# These files contain local window settings and open tabs. 
+# Better to exclude them so they don't cause merge conflicts.
+xcuserdata/
+*.xcuserdatad
+*.xccheckout
+
+# Swift Package Manager
+# ========================
+.build/
+.swiftpm/
+# Keep Package.resolved if you want to lock dependency versions
+# Package.resolved 
+
+# CocoaPods (if using)
+# ========================
+# It is generally recommended to exclude the Pods directory 
+# and let the CI/CD or developer run 'pod install'.
+Pods/
+*.xcworkspace
+
+# Carthage (if using)
+# ========================
+Carthage/Build/
+
+# Fastlane (if using)
+# ========================
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Security / Environment
+# ========================
+.env
+*.pem
+*.cer
+
+# OS Generated
+# ========================
+.DS_Store
+Thumbs.db
